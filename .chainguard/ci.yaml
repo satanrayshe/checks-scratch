@@ -1,0 +1,12 @@
+version: 1
+checks:
+  api:
+    when:
+      changed: ["api/**"]
+    steps:
+      - name: list
+        cmd: [ls, api]
+  always:
+    steps:
+      - name: list
+        cmd: [ls]
